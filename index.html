@@ -1,0 +1,64 @@
+<script src="https://pl28383705.effectivegatecpm.com/56/95/42/569542e974434f0ab768675be4d8fce0.js"></script>
+
+<div id="adblock-message" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:9999; color:white; text-align:center; padding-top:100px; font-family:Arial,sans-serif;">
+    <h1>⚠️ عذراً، تم اكتشاف حاجب إعلانات</h1>
+    <p style="font-size:20px;">يرجى تعطيل مانع الإعلانات ثم تحديث الصفحة لمشاهدة الفيديو.</p>
+</div>
+
+<div id="main-content" onclick="startEverything()" style="text-align: center; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; min-height: 100vh; padding: 20px; direction: rtl; cursor: pointer; background: #1a1a1a;">
+    <div style="background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); border: 1px solid #eee; display: inline-block; min-width: 320px; margin-top: 50px;">
+        <h2 id="status-text" style="color: #2c3e50; margin-bottom: 10px;">إضغط في أي مكان لبدء تحضير الفيديو...</h2>
+        <div id="countdown" style="font-size: 75px; color: #e74c3c; font-weight: bold; margin: 15px 0;">30</div>
+        
+        <div style="margin-top: 20px;">
+            <a id="smartLink" href="https://www.effectivegatecpm.com/ycijweqr9?key=67e80f94d83b833860cfafd64a035613" target="_blank" style="display: inline-block; padding: 15px 40px; background-color: #27ae60; color: white; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 20px;">اضغط للمشاهدة الآن</a>
+        </div>
+        <p style="color: #666; font-size: 14px; margin-top: 15px;">سيتم نقلك للفيديو تلقائياً عند انتهاء الوقت</p>
+    </div>
+</div>
+
+<script>
+    // تم ترك الرابط فارغاً بناءً على طلبك
+    var youtubeVideoUrl = "https://youtu.be/UZE2sxcYA30"; 
+
+    var timeLeft = 30; 
+    var started = false;
+
+    function startEverything() {
+        if (started) return;
+        started = true;
+        
+        document.getElementById("status-text").innerHTML = "جاري تحضير الفيديو...";
+        document.getElementById("status-text").style.color = "#27ae60";
+        
+        // فتح إعلان Smart Link في نافذة جديدة عند أول ضغطة لزيادة الربح
+        window.open("https://www.effectivegatecpm.com/ycijweqr9?key=67e80f94d83b833860cfafd64a035613", "_blank");
+
+        var downloadTimer = setInterval(function(){
+            timeLeft -= 1;
+            document.getElementById("countdown").innerHTML = timeLeft;
+            
+            if(timeLeft <= 0){
+                clearInterval(downloadTimer);
+                // التحويل التلقائي سيعمل فقط إذا قمت بوضع رابط لاحقاً
+                if(youtubeVideoUrl !== "") {
+                    window.location.href = youtubeVideoUrl;
+                } else {
+                    document.getElementById("status-text").innerHTML = "الرابط جاهز (لم يتم تحديد وجهة)";
+                }
+            }
+        }, 1000);
+    }
+
+    async function checkAdBlock() {
+        try {
+            await fetch('https://pl28383705.effectivegatecpm.com/56/95/42/569542e974434f0ab768675be4d8fce0.js', { method: 'HEAD', mode: 'no-cors' });
+        } catch (e) {
+            document.getElementById('adblock-message').style.display = 'block';
+            document.getElementById('main-content').style.display = 'none';
+        }
+    }
+    checkAdBlock();
+</script>
+
+<script src="https://pl28383959.effectivegatecpm.com/ea/fa/4a/eafa4a9fc8696aad33090f3fcee3da5b.js"></script>
